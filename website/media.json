@@ -1,0 +1,18 @@
+[
+  {
+    "source": "screenshots/playback.png",
+    "destination": "media/visual-0.png"
+  },
+  {
+    "source": "screenshots/channels.png",
+    "destination": "media/visual-1.png"
+  },
+  {
+    "source": "screenshots/playlists.png",
+    "destination": "media/visual-2.png"
+  },
+  {
+    "source": "screenshots/settings.png",
+    "destination": "media/visual-3.png"
+  }
+]
